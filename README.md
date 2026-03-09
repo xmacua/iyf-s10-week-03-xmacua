@@ -68,8 +68,9 @@ I solved these problems by reviewing the commands carefully and practicing the w
 
 ## Screenshots (optional)
 
-![Project Screenshot](![alt text](image.png))
+!Project Screenshot![alt text](image.png)
 
 ## Live Demo (if deployed)
 
 (https://xmacua.github.io/iyf-s10-week-03-xmacua)
+
